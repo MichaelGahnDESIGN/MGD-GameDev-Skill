@@ -30,7 +30,7 @@ Build original games and preserve existing game designs, engines, assets and val
 | Tests, balancing, playtesting, accessibility, profiling and release | [Quality and verification](references/quality-verification.md) |
 | Engine adapters and zero-additional-cost stack | [Engines and tools](references/engines-tools.md) |
 | Technical vocabulary, 60 techniques, copyable task prompts and acceptance checks | [Technique glossary](references/technique-glossary.md) |
-| Publicly documented studio techniques and reading list | [Studio research](references/studio-research.md) |
+| Publicly documented studio techniques, selective workflow, scope-specific review and evidence | [Studio research](references/studio-research.md) |
 
 Use illustrative [effect example](examples/effect-definition.json) and [tag registry](examples/tag-registry.json) only as data-shape examples; not a runnable engine or finalized schema.
 
