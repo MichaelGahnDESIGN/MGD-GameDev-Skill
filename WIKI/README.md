@@ -9,7 +9,7 @@ Diese versionierte Wissensbibliothek ist für Entwicklerinnen, Entwickler und KI
 | [01 – Einstieg](01-START.md) | Voraussetzungen, Installation, erster Auftrag, Scope |
 | [02 – Architektur und Produktion](02-ARCHITECTURE.md) | Spielkonzept, Vertical Slice, Daten, Enginewahl |
 | [03 – Gameplay, Tags und Editor](03-GAMEPLAY.md) | Skilltrees, Event-/Effekt-Baukasten, Karten, Status, Emotionen |
-| [04 – Visuals und Game Feel](04-VISUALS.md) | Grafik, Modelle, Texturen, Shader, Animationen, Audio |
+| [04 – Visuals und Game Feel](04-VISUALS.md) | Grafik, Modelle, Texturen, Shader, [Animationskatalog](../skills/mgd-gamedev/references/character-animation-catalog.md), Audio |
 | [05 – Welten, KI und Multiplayer](05-WORLDS-ONLINE.md) | Biome, Seeds, NPCs, Server, Plattform, Wirtschaft |
 | [06 – QA, Balancing und Performance](06-QUALITY.md) | Playtests, Bots, Debug, Profiling, Accessibility, Release |
 | [07 – Genre-Beispiele](07-EXAMPLES.md) | Action, Tactics, TCG, Racing, Tower Defense, Adventure |
