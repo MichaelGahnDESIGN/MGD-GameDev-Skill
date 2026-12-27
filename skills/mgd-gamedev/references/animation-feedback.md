@@ -10,6 +10,8 @@ Resolver priority: approved skin/character/skill override -> character+skill -> 
 
 Animation states/layers: locomotion, action, additive hit/status, facial/emotion, attach effects. Define interruptions, blend and priority (e.g. defeat > immobilize > action > locomotion); explicit start/stop/cleanup and reconnect snapshot. Emotions joy/fear/anger/sadness/surprise/pain/calm/confidence as animation/face/body tags, species-appropriate expressions; fear gameplay status separate if needed. Avoid full facial simulation when a few bones/morphs suffice. No client animation callback changes authoritative damage/collision/position/cooldowns; server events provide timing/window, playback retimes or interpolates. Visual variants cannot alter fairness.
 
+For modular hair, fur, clothing, capes, secondary chains and animation-ready asset/skin contracts, load [Modular character production](modular-character-production.md) only when relevant.
+
 ## Combat, tactical, racing, card feedback
 
 Anticipation, clear telegraphs and readable trajectories; immediate responsive local input, calibrated hit pause (cosmetic unless rule explicitly synchronized), flash/particles, subtle camera impulse/recoil, sound/transient, target reaction, release/recovery. Telegraphs, status icons, timestamps or turn results not color only. Tactics selection/range/path, blocked/invalid action, initiative/order and result; racing contact, suspension/stride, terrain sound/spray, speed, drift, collision and camera comfort; card/board highlighting of legal targets, phases, zone transitions and stack/priority. Balance effects for clarity, avoid masking hazards. Reduced motion/shake/flash, captions and volume controls; cosmetic skins maintain relevant visibility/timing.
