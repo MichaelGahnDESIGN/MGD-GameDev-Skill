@@ -17,6 +17,10 @@
 
 Normal Maps simulieren Oberflächen; sie verändern keine Silhouette. PBR-Roughness steuert Verteilung der Spiegelung. AO soll nicht doppelt gebacken/abgedunkelt werden. Planar Reflections, volumetrischer Nebel, Cloth, SSS und aufwendige Gesichtssimulation nur falls Profiling und Renderer die Kosten rechtfertigen. HDRI als Lichtquelle ist nicht HDR-Display. Godot Web Compatibility als Baseline verifizieren, native Features mit geeigneten Alternativen annähern. Detailreferenz [Visual Production](../skills/mgd-gamedev/references/visual-production.md).
 
+## Modulare Charakterproduktion
+
+Sechs saubere Referenzansichten, separate Körper/Haar/Fell/Kleidungs-/Rüstungsteile, kompatible Rig-Archetypen und lokale Blender-Automatisierung. [Praxis-Wiki: Charakterpipeline](10-CHARACTER-PIPELINE.md) bietet konkrete Verfahren und Abnahme.
+
 ## Animation statt pro Skill alles neu
 Ein semantischer Tag beschreibt die Rolle. Charakter-, Rig- und Skin-Bindings wählen passende Clips. Allgemeine humanoide Rigs wiederverwenden, Tiere benötigen geeignete Gaits, Körper-/Kopf-/Schweifbewegung. IK/Fußkontakt prüfen. Separate Attacks, Status-VFX, Emotionen, audio und Sockets; gemeinsam nutzbare Standardclips plus individuell gestaltete Signature-Moves. Trefferzeitpunkt bleibt in der Regel-Engine. Vorschau je kompatibler Figur und realer Kamera. Verringerte Bewegung/Animation ist erlaubte Darstellungsoption, nicht geringere Chancen.
 
