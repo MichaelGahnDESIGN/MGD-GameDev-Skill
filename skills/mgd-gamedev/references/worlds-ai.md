@@ -1,0 +1,15 @@
+# Worlds, procedural generation, NPCs and AI
+
+## Build a controlled generator
+
+Distinguish authored landmarks/paths and gameplay geometry from seeded decoration. Use modular kits, tag-based biome pools, weights/constraints, density masks, terrain slope/height/water filters, spatial indices, Poisson/distance sampling where suitable, grid/mesh navigation and collision checks. Consider BSP/rooms, cellular automata/caves, WFC for constrained tile patterns only if useful; height/noise, splines and rule-based placement. No algorithm is universally better. Store seed, generator/content version, parameters and generated map hash. Preview seed/editor overlays (spawn, reachable cells, navmesh, collision, cover, choke points); validate spawn safety and fair start distance, reachable goals, resource distribution, traversal, LOS, no overlaps, bounded generation attempts plus safe fallback. Separate gameplay RNG streams and cosmetic RNG; server generates/validates online maps; art variations never change competitive rules invisibly. For fixed arenas/tracks, preserve gameplay layout and vary only approved objects/enemies or use validated seed variations.
+
+Chunk/stream level data if needed. Use instance groups, culling, LOD, navmesh baking at appropriate phases; do not regenerate expensive mesh/collision/nav data every frame. Build deterministic small seed corpus and property checks. Art-directed control overrides generator, not the other way round. Use free local Blender nodes/scripts or engine editor tooling.
+
+## NPCs
+
+Separate bot-player slots from neutral/hostile ambient creatures. Define budget, goals, senses, threat/aggro, navigation, pathfinding (grid A*, navmesh where relevant), perception radius/LOS, action availability, cooldown/resources and behavior. Start with state machines or simple utility scoring; consider behavior trees for reusable complex tasks; GOAP or advanced AI only justified. Reuse the same action validation and effects as human players; do not grant hidden stats, information or power unless an explicitly designed difficulty. Difficulty based on strategy, reaction or allowed parameters; test AI fairness and telegraphs. Boss phases and encounters data-driven, no infinite trigger loops/deadlocks. Actor animation/emotion tags for readable states. Time-slice expensive decisions, event-driven updates, spatial queries and object lifecycle; profile.
+
+## Low population and solo play
+
+Modes define player slots, bots, fill policy, teams, creatures separately. Private lobbies/invitation code, friend invites, training, solo, coop, unranked, reconnect and explicit bot takeover rules; no fake humans. Ranked PvP rating not farmable by PvE or easy AI. Bound match/search time by design and capture wait/abandon metrics; no guarantee before evidence. AI simulator can explore and replay generated maps, but human playtests still decide enjoyment.

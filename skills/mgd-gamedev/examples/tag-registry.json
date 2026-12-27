@@ -1,0 +1,55 @@
+{
+  "exampleOnly": true,
+  "version": "example-1",
+  "tags": [
+    {
+      "id": "anim.attack.sword",
+      "kind": "technical",
+      "alias": "Tag-A-Sword",
+      "domain": "animation"
+    },
+    {
+      "id": "anim.defense.shield",
+      "kind": "technical",
+      "alias": "Tag-D-Shield",
+      "domain": "animation"
+    },
+    {
+      "id": "anim.effect.burn",
+      "kind": "technical",
+      "alias": "Tag-E-Burn",
+      "domain": "animation"
+    },
+    {
+      "id": "label.flame",
+      "kind": "label",
+      "name": "Flame",
+      "domain": "search"
+    },
+    {
+      "id": "status.burn",
+      "kind": "technical",
+      "domain": "status"
+    },
+    {
+      "id": "emotion.fear",
+      "kind": "technical",
+      "domain": "emotion"
+    },
+    {
+      "id": "effect.debuff",
+      "kind": "technical",
+      "domain": "effect"
+    },
+    {
+      "id": "vfx.fire.burn",
+      "kind": "technical",
+      "domain": "vfx"
+    },
+    {
+      "id": "anim.magic.fire",
+      "kind": "technical",
+      "domain": "animation"
+    }
+  ]
+}

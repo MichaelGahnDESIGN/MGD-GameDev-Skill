@@ -1,0 +1,53 @@
+{
+  "exampleOnly": true,
+  "definitionVersion": "example-1",
+  "id": "skill.ember",
+  "name": "Ember",
+  "description": "Illustrative data; not a runtime schema or balance recommendation.",
+  "iconRef": "example.icon.ember",
+  "labels": [
+    "label.flame"
+  ],
+  "activation": "active",
+  "effects": [
+    {
+      "type": "damage",
+      "trigger": "hit",
+      "target": "enemy",
+      "damageType": "special",
+      "amount": {
+        "op": "multiply",
+        "args": [
+          {
+            "var": "caster.satk"
+          },
+          {
+            "literal": 0.07
+          }
+        ]
+      },
+      "unit": "hp_raw",
+      "polarity": "debuff"
+    },
+    {
+      "type": "apply_status",
+      "trigger": "hit",
+      "target": "enemy",
+      "status": "status.burn",
+      "polarity": "debuff",
+      "timing": {
+        "mode": "turn_based",
+        "duration": 2,
+        "unit": "turn",
+        "tick": "turn_end"
+      },
+      "stackPolicy": "refresh"
+    }
+  ],
+  "presentation": {
+    "release": "anim.magic.fire",
+    "targetStatus": "anim.effect.burn",
+    "vfx": "vfx.fire.burn"
+  },
+  "note": "Duration and coefficient are fictional. Status damage, rounding, targeting, cost and authority require a real project contract."
+}
