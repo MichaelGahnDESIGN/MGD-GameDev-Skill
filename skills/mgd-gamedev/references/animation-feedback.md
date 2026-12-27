@@ -2,6 +2,8 @@
 
 Use the same gameplay ID/phase with different presentation profiles. Actor rig-specific bindings map semantic roles to clips, sockets, VFX and audio. For example sword = anim.attack.sword (Tag-A-Sword), shield = anim.defense.shield (Tag-D-Shield), burn target = anim.effect.burn (Tag-E-Burn). Spell release vs victim burn are different events. Phases: anticipate/windup, release, travel, impact, sustain, recovery/end; state/locomotion and target reactions separate. Passive effects may need a brief cue/icon rather than perpetual animation.
 
+For scoping standard animations (movement, combat, status, emotions and result screens), use the [character animation catalogue](character-animation-catalog.md) and its minimum viable clip/role checklist before creating assets.
+
 ## Resolver and reusable rig library
 
 Prefer standard humanoid bone names and rest pose within compatible rigs; quadrupeds, bipeds, flying creatures, serpents and other anatomies need appropriate separate movement/rig archetypes. Retarget only compatible weights, orientations, proportion and joint axes. Use IK feet/hands, grips, body lean, correct root motion and gait timing; check deformation and feet/hoof contact across terrain and speed. Use local Blender actions/NLA, bone-based secondary motion, limited morphs, shared material and animation sets; export/bake as needed. Do not force identical clips across creatures. Modular actor/mount/saddle/rider, weapon sockets and cosmetic attachment compatibility.
