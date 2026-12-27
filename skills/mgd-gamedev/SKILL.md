@@ -23,6 +23,7 @@ Build original games and preserve existing game designs, engines, assets and val
 | Generic tags, effect builder, attributes, cards, skills, buffs, events, UI and editor | [Gameplay systems](references/gameplay-systems.md) |
 | Rigging, animation tags, VFX, emotions, audio and game feel | [Animation and feedback](references/animation-feedback.md) |
 | 2D/2.5D/3D, modeling, PBR, shaders, lighting, quality levels, optimization | [Visual production](references/visual-production.md) |
+| Character reference views, modular hair/fur/garments, skins, rig/export automation | [Modular character production](references/modular-character-production.md) |
 | Procedural worlds, NPCs, generators, pathfinding and AI | [Worlds and AI](references/worlds-ai.md) |
 | Multiplayer, platform, accounts, data, moderation, economy and security | [Platform and multiplayer](references/platform-multiplayer.md) |
 | Tests, balancing, playtesting, accessibility, profiling and release | [Quality and verification](references/quality-verification.md) |
