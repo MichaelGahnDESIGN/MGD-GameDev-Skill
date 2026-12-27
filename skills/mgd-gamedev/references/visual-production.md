@@ -32,6 +32,10 @@ Original visual identity -> composition/reference and fixed comparison camera ->
 | Cloth / facial expressions | Prefer secondary bones/baked cloth or lightweight morphs; runtime cloth and complex face models optional and separately benchmarked. |
 | Procedural instancing | MultiMesh/instances, batching, material reuse, spatially grouped culling, LOD/HLOD, impostors where appropriate. |
 
+## Modular characters and stylized rendering
+
+For six-view neutral references, separated bodies, sculpted hair clumps, fur tufts/cards, garments and capes, toon materials, bone-based secondary motion, procedural builder proposals and skin compatibility, use [Modular character production](modular-character-production.md). Actual renderer, asset QA and gameplay camera remain authoritative.
+
 ## Browser and rendering tiers
 
 Verify actual engine/export/renderer version before feature selection. Godot 4 browser baseline: Compatibility/WebGL 2 according to current stable documentation; no automatic Forward+/native volumetric fog, SSR, light projectors or native SSS assumption. Verify SSAO, glow, lightmap bake availability and screen buffers on actual version and Web device. Approximate unsupported effects or omit. Three.js WebGPURenderer/TSL with WebGL 2 fallback is an optional engine/preview candidate for a concrete task, validate fallback separately; no engine migration by default. See [Godot renderers](https://docs.godotengine.org/en/stable/tutorials/rendering/renderers.html), [Godot Web-export](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html), [Three.js](https://threejs.org/manual/pages/webgpurenderer).
