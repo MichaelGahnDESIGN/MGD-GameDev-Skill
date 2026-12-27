@@ -89,6 +89,9 @@ Ein visueller Effekt-Builder kann Name, Beschreibung, Icon, Tags, Freischaltung,
 
 ## Tags und Animationssystem
 
+[Standard-Animationskatalog](skills/mgd-gamedev/references/character-animation-catalog.md): vollständige Rollen-Checkliste für Bewegung, Angriffe, Zauber, Status, Emotionen, Spawn, Sieg und Niederlage; rigbasierte Wiederverwendung, klare Bindings und kleine Startpakete statt neuer Clips für jeden Skill. [Wiki: Animationen](WIKI/04-VISUALS.md).
+
+
 Tags beschreiben **was** gebraucht wird. Die Präsentation entscheidet, **wie** es aussieht. Beispiele:
 
 | UI-Label / Tag | Technische ID | Bedeutung |
