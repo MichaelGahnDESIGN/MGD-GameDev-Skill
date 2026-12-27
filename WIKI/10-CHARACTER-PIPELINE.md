@@ -22,6 +22,8 @@ Eine schöne Charakterillustration ist noch kein gutes Spielmodell. Ein Image-to
 
 Tripo ist ein optionaler bereits autorisierter Weg, kein Pflichttool. Laut aktueller Dokumentation verarbeitet Multi-View bis zu vier Ansichten; die obere und untere Ansicht bleiben zusätzliche Blender-Referenzen. Keine Projektkosten, keine separate API, keine unkontrollierten Credits. Details inklusive Kamerakonvention, Pose, Beleuchtung und Qualitätscheck im [3D-Artist-Produktionsleitfaden](https://github.com/MichaelGahnDESIGN/MGD_3D-Artist_Skill/blob/HEAD/skills/mgd-3d-artist/references/MGD_Modular-Character-Pipeline.md), sofern verfügbar.
 
+**Animationsplanung:** [Standardkatalog und minimale Clip-Produktion](../skills/mgd-gamedev/references/character-animation-catalog.md) vor Serienproduktion nutzen. Rollen, Pose/Clip, Animationstag, Rig und Skillphase getrennt halten; zusätzliche Clips nur bei tatsächlich erforderlicher Mechanik.
+
 ## Was auf mobilen Geräten sinnvoll ist
 
 | Element | Baseline | Optional bei gemessenem Nutzen |
