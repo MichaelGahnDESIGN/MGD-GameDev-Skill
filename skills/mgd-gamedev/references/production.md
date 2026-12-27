@@ -27,7 +27,7 @@ Content IDs -> typed schema -> small editor/forms if needed -> validation -> imp
 | /wissen, living documentation, evidence, project handoffs | [MGD Living Documentation](https://github.com/MichaelGahnDESIGN/MGD_Living-Documentation) |
 | Search existing structure using Graphify; no fabricated graph | [Graphify](https://github.com/Graphify-Labs/graphify) |
 | Accounts, backoffice, privacy, role-based platform, Docker | [MGD Plattform-Builder](https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder), /platform only scope needed |
-| Original assets, rigging, look development | MGD 3D Artist Skill (if available in user's installation) |
+| Original assets, rigging, look development | [MGD 3D Artist Skill](https://github.com/MichaelGahnDESIGN/MGD_3D-Artist_Skill) (if available); [modular character production](modular-character-production.md) |
 | Real playtest and bug evidence | [MGD AI PlayTest](https://github.com/MichaelGahnDESIGN/MGD_AI-PlayTest_SKILL), [MGD BugReport](https://github.com/MichaelGahnDESIGN/MGD_BugReport_SKILL) |
 | Backup ahead of risk, cleanup, handoff | [MGD Backup](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL), [MGD ProjectClean](https://github.com/MichaelGahnDESIGN/MGD_ProjectClean_SKILL), [MGD AI Thread](https://github.com/MichaelGahnDESIGN/MGD_AI-Thread) |
 | Optional focused methodology | ECC, Superpowers, Serion89/gamedev only when available, verified provenance, license, costs, no overlapping workflow; no installation by default |
