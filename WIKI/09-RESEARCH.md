@@ -15,3 +15,6 @@ Die ausführliche [Quellentabelle mit kostenloser praktischer Adaption](../skill
 | Accessibility Guidelines | konkrete Eingabe-/Darstellungsprüfungen, kein automatisches Compliance-Versprechen |
 
 Praktisches Vorgehen: aus jeder Quelle ein überprüfbares Problem und eine kleine Maßnahme formulieren; mit vorhandenen Tools umsetzen, Profiling/Playtest als Beleg, keine überdimensionierte Studio-Infrastruktur nachbauen. Quellen werden bei neuen Versionen gezielt nach Bedarf überprüft. Öffentliche technische Ideen sind keine Lizenz zur Übernahme des Quellcodes oder der Assets.
+
+### Selektive Studio-Methoden
+[Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) (MIT) liefert Anregungen zu risikobasiertem Prüfaufwand, Vertical Slice, Balancing, Profiling, Regression und kurzen Checkpoints. [Eigene MGD-Adaption](../skills/mgd-gamedev/references/studio-research.md#selective-studio-workflow); kein zweites Framework, keine automatische Installation oder Agenten-/Hook-Pflicht. Fehlende Messdaten als nicht geprüft ausweisen.
