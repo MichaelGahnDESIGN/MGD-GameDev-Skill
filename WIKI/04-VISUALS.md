@@ -24,6 +24,10 @@ Sechs saubere Referenzansichten, separate Körper/Haar/Fell/Kleidungs-/Rüstungs
 ## Animation statt pro Skill alles neu
 Ein semantischer Tag beschreibt die Rolle. Charakter-, Rig- und Skin-Bindings wählen passende Clips. Allgemeine humanoide Rigs wiederverwenden, Tiere benötigen geeignete Gaits, Körper-/Kopf-/Schweifbewegung. IK/Fußkontakt prüfen. Separate Attacks, Status-VFX, Emotionen, audio und Sockets; gemeinsam nutzbare Standardclips plus individuell gestaltete Signature-Moves. Trefferzeitpunkt bleibt in der Regel-Engine. Vorschau je kompatibler Figur und realer Kamera. Verringerte Bewegung/Animation ist erlaubte Darstellungsoption, nicht geringere Chancen.
 
+## Standard-Animationskatalog
+
+[Technische Checkliste](../skills/mgd-gamedev/references/character-animation-catalog.md) mit Grundbewegung (Idle, Walk, Run, Start/Stop, Turn, Jump/Land), Standard-/Spezial-/Ultimate, Zauber/Heilung, Block/Ausweichen/Item, Treffer/Besiegt/Revive, Status-/Emotions-Layern, Start/Intro/Sieg/Niederlage. Nicht jede Rolle ist ein individueller Clip; zuerst nur tatsächliche Pflichtrollen je Rig/Genre abdecken, beispielsweise kleines Startpaket von ca. 10–14 Clip-Quellen pro Archetyp als grobe Arbeitsannahme. Bindings, Sockets, Phasen, Root Policy, Fallbacks, Treffer-Lesbarkeit und reale Zielkamera/Geräte prüfen.
+
 ## Game Feel und Audio
 Anticipation, sichtbare Ausführung, Trefferreaktion, Recovery; dezente Kameraimpulse/audiovisuelle Effekte, kein Verbergen von Telegraphern. Schritte nach Oberflächen, Wetter, Musikstimmung, SFX/Voice, Lautstärkebusse, klare UI-Töne. Statische Animation ist oft weniger glaubwürdig als kleine Variation; Variation darf aber Spielregeln nicht verändern. Originale, lokale oder nachweislich lizenzierte kostenlose Musik/Assets; keine kopierten Originalwerke. [Animation, Audio und Feedback](../skills/mgd-gamedev/references/animation-feedback.md).
 
