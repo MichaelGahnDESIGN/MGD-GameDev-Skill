@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased – 2026-12-27
+
+- General character animation catalogue with reusable locomotion, action, reaction, status, emotion and presentation roles; minimal clip scopes, editor binding/QA and engine authority contract. Selective skill and Wiki navigation. Documentation only; no release or engine testing.
+
 ## 0.1.1 Pre-Alpha – 2026-12-27
 
 - Modular character production, six-view reference protocols, stylized hair, fur, clothes, cape and secondary animation, anime/cel materials, skin and rig contracts.
