@@ -139,6 +139,8 @@ Beispielgenres: Action-RPG, Tactics, TCG, Tower Defense, Strategiespiel, Racing,
 
 ## Studio-Methoden und Qualität
 
+[Selektive Studio-Workflows](skills/mgd-gamedev/references/studio-research.md#selective-studio-workflow): eigene MGD-Adaption öffentlich dokumentierter Methoden aus Claude Code Game Studios (MIT), mit risikobasierter Prüftiefe, kleinen Regressionstests und kurzen Übergaben. Keine neue Abhängigkeit oder Installation.
+
 Der Skill stützt sich auch auf veröffentlichte Engineering-Berichte und Präsentationen, u.a. Epics Gameplay Tags/Ability System, Guerrillas prozedurale Weltplatzierung, Ubisofts prozedurale Biome, Riots deterministische Replays und EA SEEDs automatisierte Spieltests. Diese Techniken inspirieren **eigenständige, lokal umsetzbare Verfahren im kleinen Maßstab**, nicht die Übernahme fremder Spiele, Assets oder Implementierungen. Keine kostenpflichtigen Tools oder AAA-Umfangsversprechen.
 
 Frühe Vertikal-Szene, Style Bible, modulare Bibliothek, feste Szenenvergleiche, Headless-Bot-Matches, deterministische Seed-Tests, Profiling vor Optimierung und echte menschliche Playtests. Keine automatisch veröffentlichten Balanceänderungen. [Quellen und Adaptionen](skills/mgd-gamedev/references/studio-research.md) · [Wiki: Qualität](WIKI/06-QUALITY.md).
