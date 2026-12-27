@@ -14,7 +14,7 @@ Measure first: fixed target device/camera/quality/resolution/seed, CPU and GPU t
 
 ## Accessibility and localization
 
-Remappable input, keyboard/controller/touch where intended, clear focus and readable text, scalable UI, sufficient contrast, no color-only signals, captions/visual alternatives, audio bus sliders, reduced motion/shake/flash, input/timing options if compatible with mode, pause in offline games. Test with actual input and real players; no accessibility compliance claims. Localized text IDs, pluralization and variable formatting, expansion, RTL if target, UTF/IME, language-neutral data and safe localized tooltip parameters. Settings easily discoverable; do not reset preferences casually. See [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/gaming/accessibility/guidelines).
+Remappable input, keyboard/controller/touch where intended, clear focus and readable text, scalable UI, sufficient contrast, no color-only signals, captions/visual alternatives, audio bus sliders, reduced motion/shake/flash, input/timing options if compatible with mode, pause in offline games. Test with actual input and real players; no accessibility compliance claims. Localized text IDs, pluralization and variable formatting, expansion, RTL if target, UTF/IME, language-neutral data and safe localized tooltip parameters. Settings easily discoverable; do not reset preferences casually. See [Xbox Accessibility Guidelines archive](https://learn.microsoft.com/en-us/gaming/accessibility/guidelines) and updated [Xbox documentation: UI navigation](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation).
 
 ## Release readiness
 
