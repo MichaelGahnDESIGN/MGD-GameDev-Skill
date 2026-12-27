@@ -14,3 +14,5 @@ Reviewed public source descriptions on 2026-12-27. These are engineering and pro
 | [Xbox Accessibility Guidelines](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation) | Public accessibility reference for games. | Remappable controls, redundancy, contrast/scale, reduced motion and player tests; not certification. |
 
 General production methods applicable at small scale: vertical slice, style bible, modular kit, iteration with reference camera, data-driven authoring, profiling before optimization, automated build and content checks, reproducible bugs, documented decisions, reusable assets and short feedback loops. Adapt techniques to game constraints; do not pretend all studios use the exact same workflow or that a talk guarantees current product behavior. Check updated primary docs when implementing a version-sensitive feature.
+
+For concise task prompts and 60 named techniques, see [Technique glossary](technique-glossary.md). Select relevant entries only; source descriptions and examples are not product guarantees.
