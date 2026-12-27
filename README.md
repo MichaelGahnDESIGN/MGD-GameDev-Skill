@@ -107,6 +107,8 @@ Gemeinsamer Katalog, typisierte Tags getrennt von frei benennbaren Such-Labels. 
 
 ## Grafik und Game Feel
 
+[**Game Development Technique Glossary (60 Techniken)**](skills/mgd-gamedev/references/technique-glossary.md): eigenständiges, recherchiertes Fachglossar mit konkreten Prompt-Bausteinen, Anwendungszweck und Prüfbedingungen zu Materialien/Licht, Rendering, Game Feel, Animation, Welten/KI und Multiplayer/Barrierefreiheit. Nur aufgabenrelevante Zeilen laden, keine zusätzliche kostenpflichtige Abhängigkeit.
+
 Grafikqualität beginnt bei einer konsistenten visuellen Identität, nicht beim wahllosen Hinzufügen von Effekten:
 
 1. Referenz und Style Bible, feste Kamera, Blockout/Modeling, UV.
