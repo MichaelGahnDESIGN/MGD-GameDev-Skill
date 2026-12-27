@@ -31,6 +31,7 @@ Der MGD GameDev Skill sammelt diese Arbeitsweise in einem portablen Paket für C
 - [Architektur und Effekt-Builder](#architektur-und-effekt-builder)
 - [Tags und Animationssystem](#tags-und-animationssystem)
 - [Grafik und Game Feel](#grafik-und-game-feel)
+- [Modulare Charakterproduktion](#modulare-charakterproduktion)
 - [Engines und Genres](#engines-und-genres)
 - [Studio-Methoden und Qualität](#studio-methoden-und-qualität)
 - [Zusammenspiel mit MGD-Skills](#zusammenspiel-mit-mgd-skills)
@@ -114,6 +115,12 @@ Grafikqualität beginnt bei einer konsistenten visuellen Identität, nicht beim 
 
 Weitere Techniken: splinebasiertes und prozedurales Modeling, Cloth (optional), SSS, Planar Reflections, Facial Morphs, 2D-Layer und Sprite-Atlanten. Browser-Kompatibilität ist keine Desktop-Featuregarantie. Godot Web Compatibility als Baseline verifizieren, WebGPU/Three.js nur bei konkretem Bedarf und gemessenem Nutzen. [Grafikreferenz](skills/mgd-gamedev/references/visual-production.md) · [Wiki](WIKI/04-VISUALS.md).
 
+## Modulare Charakterproduktion
+
+Für Anime-/Cel-Shading und andere Stile wird ein Charakter nicht als monolithisches KI-Modell behandelt. Die neutrale, freigegebene Sechs-Ansichten-Referenz (Front, links, rechts, Rücken, oben, unten), ein rig-fähiger Körper, einzelne Haare/Fellbüschel, Kleidung, Umhänge, Ausrüstung und Materialvarianten schaffen wiederverwendbare Spielmodelle und kosmetische Skins. Tripo Studio unterstützt laut aktueller Dokumentation vier direkte Multi-View-Eingaben; Top/Down bleiben zusätzliche Blender-Referenzen. Das Tool ist optional und nur innerhalb bereits autorisierter kostenloser Ressourcen nutzbar.
+
+Geplante lokale Builder: ReferencePack, Hair/Fur/Garment/Cape/Rig/Material Builder, Animation Manager, LOD und Export/Validator. Blender-Python und Geometry Nodes statt wiederholter KI-Generierung, vorbereitete Bone-Animation statt teurer Echtzeit-Haar-/Stoffsim, Render-/Skin-/Rig-Kompatibilitätsprüfung und echte Browser-/Mobile-/Native-Gerätetests. Keine mitgelieferten Builder oder Runtime-Garantie. [Fachreferenz](skills/mgd-gamedev/references/modular-character-production.md) · [Wiki: Charakterpipeline](WIKI/10-CHARACTER-PIPELINE.md) · [MGD 3D Artist Skill](https://github.com/MichaelGahnDESIGN/MGD_3D-Artist_Skill).
+
 ## Engines und Genres
 
 Godot ist eine geeignete kostenfreie Standardoption, aber kein Migrationszwang. Der Kern bleibt unabhängig von der Engine:
@@ -142,14 +149,14 @@ Frühe Vertikal-Szene, Style Bible, modulare Bibliothek, feste Szenenvergleiche,
 | [MGD AI PlayTest](https://github.com/MichaelGahnDESIGN/MGD_AI-PlayTest_SKILL) | Spielspaß und Bedienbarkeit |
 | [MGD BugReport](https://github.com/MichaelGahnDESIGN/MGD_BugReport_SKILL) | Reproduzierbare Problemberichte |
 | [MGD Backup](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL), [MGD ProjectClean](https://github.com/MichaelGahnDESIGN/MGD_ProjectClean_SKILL), [MGD AI Thread](https://github.com/MichaelGahnDESIGN/MGD_AI-Thread) | Backups, Cleanup, Übergabe |
-| MGD 3D Artist Skill (falls verfügbar) | Spezialisierte, kostenbewusste Asset-Produktion |
+| [MGD 3D Artist Skill](https://github.com/MichaelGahnDESIGN/MGD_3D-Artist_Skill) (falls verfügbar) | Spezialisierte, kostenbewusste Asset-Produktion |
 | [Graphify](https://github.com/Graphify-Labs/graphify) (falls eingerichtet) | Technische Strukturkarte, keine Laufzeitabnahme |
 
 Kein Auto-Install von Fremd-Skills, Hooks, externen Diensten oder kostenpflichtigen Abhängigkeiten. Installationsscope, Herkunft, Version, Kosten und Projektregeln prüfen. Bestehende Skills gezielt laden und keine doppelten TODO-/Wissensstrukturen erstellen.
 
 ## Token-Effizienz
 
-Das kurze `SKILL.md` ist der Einstieg. Neun thematische Referenzen werden nur bei Bedarf geladen. Das Wiki richtet sich an Menschen und darf nicht pauschal in den Modellkontext geladen werden.
+Das kurze `SKILL.md` ist der Einstieg. Zehn thematische Referenzen werden nur bei Bedarf geladen. Das Wiki richtet sich an Menschen und darf nicht pauschal in den Modellkontext geladen werden.
 
 - Erst vorhandene Systeme, Assets und Dokumentation prüfen.
 - Gezielt suchen und nur relevante Dateiausschnitte lesen.
@@ -176,7 +183,7 @@ Beispielprompts:
 MGD-GameDev-Skill/
 ├── skills/mgd-gamedev/
 │   ├── SKILL.md
-│   ├── references/ (9 thematische Module)
+│   ├── references/ (10 thematische Module)
 │   └── examples/ (illustrative, nicht ausführbare JSON-Daten)
 ├── WIKI/ (ausführliche menschliche Anleitungen)
 ├── AGENTS.md
@@ -187,11 +194,11 @@ MGD-GameDev-Skill/
 └── LICENSE
 ```
 
-[Wiki-Startseite](WIKI/README.md) · [Erste Schritte](WIKI/01-START.md) · [Architektur](WIKI/02-ARCHITECTURE.md) · [Gameplay](WIKI/03-GAMEPLAY.md) · [Visuals](WIKI/04-VISUALS.md) · [Welten und Multiplayer](WIKI/05-WORLDS-ONLINE.md) · [QA](WIKI/06-QUALITY.md) · [Beispiele](WIKI/07-EXAMPLES.md) · [Zusatzkosten und MGD-Workflow](WIKI/08-WORKFLOW.md) · [Studio-Recherche](WIKI/09-RESEARCH.md).
+[Wiki-Startseite](WIKI/README.md) · [Erste Schritte](WIKI/01-START.md) · [Architektur](WIKI/02-ARCHITECTURE.md) · [Gameplay](WIKI/03-GAMEPLAY.md) · [Visuals](WIKI/04-VISUALS.md) · [Welten und Multiplayer](WIKI/05-WORLDS-ONLINE.md) · [QA](WIKI/06-QUALITY.md) · [Beispiele](WIKI/07-EXAMPLES.md) · [Zusatzkosten und MGD-Workflow](WIKI/08-WORKFLOW.md) · [Studio-Recherche](WIKI/09-RESEARCH.md) · [Modulare Charakterpipeline](WIKI/10-CHARACTER-PIPELINE.md).
 
 ## Status, Sicherheit und Support
 
-**0.1.0 Pre-Alpha (Dokumentationsstand, kein veröffentlichter Release-Tag behauptet).** Dies ist ein Wissens-/Workflow-Skill mit Beispiel-Datensätzen, keine Game Engine, kein funktionsfähiger Skill-Editor, kein fertiges Multiplayer-Framework. Kompatibilität, Laufzeit, tatsächliche Installation im Agenten und fremde Engine-Builds müssen im Zielprojekt getestet werden. Kein automatischer Deployment, keine privaten Projektinformationen, keine kopierten geschützten Assets/Implementierungen. Keine zusätzlichen Kosten.
+**0.1.1 Pre-Alpha (Dokumentationsstand, kein veröffentlichter Release-Tag behauptet).** Dies ist ein Wissens-/Workflow-Skill mit Beispiel-Datensätzen, keine Game Engine, kein funktionsfähiger Skill-Editor, kein fertiges Multiplayer-Framework. Kompatibilität, Laufzeit, tatsächliche Installation im Agenten und fremde Engine-Builds müssen im Zielprojekt getestet werden. Kein automatischer Deployment, keine privaten Projektinformationen, keine kopierten geschützten Assets/Implementierungen. Keine zusätzlichen Kosten.
 
 <!-- MGD-USAGE-SUPPORT:START -->
 > [!CAUTION]
