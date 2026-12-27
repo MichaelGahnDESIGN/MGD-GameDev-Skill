@@ -2,6 +2,8 @@
 
 ## Unreleased – 2026-12-27
 
+- Original glossary of 60 game-development techniques with concise prompt fragments, implementation constraints, acceptance checks and public research references. Indexed from SKILL, README and Wiki; no runtime tests or release.
+
 - General character animation catalogue with reusable locomotion, action, reaction, status, emotion and presentation roles; minimal clip scopes, editor binding/QA and engine authority contract. Selective skill and Wiki navigation. Documentation only; no release or engine testing.
 
 ## 0.1.1 Pre-Alpha – 2026-12-27
