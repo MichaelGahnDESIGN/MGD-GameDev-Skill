@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 Pre-Alpha – 2026-12-27
+
+- Modular character production, six-view reference protocols, stylized hair, fur, clothes, cape and secondary animation, anime/cel materials, skin and rig contracts.
+- Proposed zero-extra-cost local Blender builder workflow, engine import and target hardware validation; cross-link detailed MGD 3D Artist production reference.
+- Detailed Wiki chapter and selective skill index; documentation only, no builders implemented or release published.
+
 ## 0.1.0 Pre-Alpha – 2026-12-27
 
 - Initial modular engine-neutral skill, public MIT documentation.
